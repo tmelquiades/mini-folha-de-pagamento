@@ -31,7 +31,6 @@ mini-folha/
 npm install
 npm test                    # todos os testes
 npm run typecheck           # checagem de tipos
-npx vitest run inss         # só os testes do INSS (dentro de packages/core)
 npx vitest inss             # modo watch, bom para TDD
 ```
 
@@ -44,8 +43,8 @@ npx vitest inss             # modo watch, bom para TDD
 - [x] Tabelas de 2026 versionadas por competência (`tabelas/2026.ts`)
 - [x] `calcularFGTS`
 - [x] `calcularINSS` (progressivo, com teto)
-- [ ] `calcularIRRF` (tabela progressiva + redutor da Lei 15.270/2025): em andamento
-- [ ] `calcularContracheque` (orquestra INSS → IRRF → FGTS e monta o líquido)
+- [x] `calcularIRRF` (tabela progressiva + redutor da Lei 15.270/2025): em andamento
+- [x] `calcularContracheque` (orquestra INSS → IRRF → FGTS e monta o líquido)
 
 ### Fases seguintes
 
